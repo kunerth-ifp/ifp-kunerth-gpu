@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use or refer to this work, please cite it as below."
+title: "ifp-kunerth-gpu: an exploratory GPU search for integer factorisation via Kunerth-type quadratics"
+authors:
+  - family-names: "YOUR-SURNAME"
+    given-names: "YOUR-GIVEN-NAMES"
+version: "6.0"
+date-released: "2026-12-01"
+license: MIT
+repository-code: "https://github.com/YOUR-USERNAME/ifp-kunerth-gpu"
